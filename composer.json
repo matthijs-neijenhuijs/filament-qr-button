@@ -1,0 +1,58 @@
+{
+    "name": "matthijs-neijenhuijs/filament-qr-button",
+    "description": "A Filament table column component for displaying QR codes based on record URLs",
+    "keywords": [
+        "laravel",
+        "filament",
+        "qr-code",
+        "table-column",
+        "filament-plugin"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^4.0",
+        "lara-zeus/simple-qrcode": "^5.0",
+        "illuminate/support": "^11.0|^12.0",
+        "spatie/laravel-pdf": "^2.0",
+        "dompdf/dompdf": "^3.1"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^9.0",
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MatthijsNeijenhuijs\\FilamentQrButton\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MatthijsNeijenhuijs\\FilamentQrButton\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MatthijsNeijenhuijs\\FilamentQrButton\\FilamentQrButtonServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
